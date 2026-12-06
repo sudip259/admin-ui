@@ -1,0 +1,27 @@
+# dependencies and generated output
+**/node_modules
+**/.next
+**/out
+**/build
+**/dist
+**/coverage
+**/.cache
+**/.turbo
+**/.pnpm-store
+
+# version control and local tooling
+.git
+.idea
+.vscode
+
+# local environment and secrets
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# generated files and logs
+**/*.tsbuildinfo
+**/next-env.d.ts
+**/*.log
+*.tsbuildinfo

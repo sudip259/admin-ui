@@ -1,21 +1,52 @@
-# Next.js template
+# Admin UI
 
-This is a Next.js template with shadcn/ui.
+Admin UI is a web dashboard for managing users and clients through the project's
+backend API. It provides role-based access: superadmins can manage user
+accounts, while admins can create and manage clients. Superadmins can view
+clients.
 
-## Adding components
+## Features
 
-To add components to your app, run the following command:
+- Sign in, sign out, and automatic access-token refresh.
+- Search and paginate users and clients.
+- Create, edit, and delete user accounts (superadmin).
+- Create normal and special clients, and edit or delete normal clients (admin).
+- Add multiple clients in one form and upload client profile images.
 
-```bash
-npx shadcn@latest add button
+## Tech stack
+
+- Next.js 16 and React
+- TypeScript
+- TanStack React Query and React Table
+- Tailwind CSS
+
+## Configuration
+
+Set `NEXT_PUBLIC_API_URL` in `.env.local` to the backend API base URL. This
+variable is used by the browser to send API requests.
+
+## Development
+
+Install dependencies and start the development server:
+
+```sh
+pnpm install
+pnpm dev
 ```
 
-This will place the ui components in the `components` directory.
+Or, with Docker Compose, create `.env.local` with `NEXT_PUBLIC_API_URL` set and
+run:
 
-## Using components
+```sh
+docker compose up --build
+```
 
-To use the components in your app, import them as follows:
+The app is available at [http://localhost:3000](http://localhost:3000).
 
-```tsx
-import { Button } from "@/components/ui/button";
+## Useful commands
+
+```sh
+pnpm lint
+pnpm typecheck
+pnpm build
 ```
