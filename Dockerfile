@@ -1,6 +1,6 @@
 FROM node:24-alpine
 
-WORKDIR /app
+WORKDIR /ticket-booking-system
 # Ensure consistent package manager versions across environments
 RUN corepack enable
 

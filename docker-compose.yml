@@ -1,11 +1,13 @@
+name: ticket-booking-system
+
 services:
-  admin-ui:
+  ticket-booking-system:
     build: .
     env_file:
       - .env.local
     ports:
       - "3000:3000"
     volumes:
-      - .:/app
-      - /app/node_modules
-      - /app/.next
+      - .:/ticket-booking-system
+      - /ticket-booking-system/node_modules
+      - /ticket-booking-system/.next
